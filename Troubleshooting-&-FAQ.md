@@ -10,6 +10,7 @@ If you would like BotOrNot access without rate limits, contact us about our comm
 
 ### 500 Internal Server Error
 9 times out of 10 this error happens because you're missing something the backend code is looking for in the request body. Make sure the following are true:
+
 1. The body of your POST request is a JSON string and not form-data
 2. The `content` field of the request object is an array of tweet objects, each of which contain their user objects (this is how they usually come from Twitter)
 3. The `user_id` and `screen_name` are provided in the `meta` object and they refer to the user whose timeline is being analyzed
