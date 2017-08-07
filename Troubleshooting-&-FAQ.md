@@ -20,3 +20,8 @@ This is often due to an issue at the ISP level. We've seen this with requests co
 
 ### 503 Service Unavailable
 This error happens when our web server is not forwarding requests to the BotOrNot service. This error most often occurs when we are pushing an update to the backend code, but sometimes happens when the service is over capacity. In either case, wait 60 seconds and try again. Updates may take up to 5 minutes to complete, so be patient if you see this error.
+
+Other Errors
+----
+### `tweepy.error.TweepError: 'Bad Authentication data.'`
+As discussed in [an issue](https://github.com/IUNetSci/botometer-python/issues/10), this is due to an issue with your Twitter API keys (not Mashape). Check carefully for typos introduced by copy-pasting. You can troubleshoot your Twitter API connection with the Tweepy API object property: `bom.twitter_api`. Try something like [`bom.twitter_api.verify_credentials()`](http://docs.tweepy.org/en/v3.5.0/api.html#API.verify_credentials).
