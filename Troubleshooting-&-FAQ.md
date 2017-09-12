@@ -21,6 +21,9 @@ This is often due to an issue at the ISP level. We've seen this with requests co
 ### 503 Service Unavailable
 This error happens when our web server is not forwarding requests to the BotOrNot service. This error most often occurs when we are pushing an update to the backend code, but sometimes happens when the service is over capacity. In either case, wait 60 seconds and try again. Updates may take up to 5 minutes to complete, so be patient if you see this error.
 
+### 504 Gateway Timeout
+This seems to happen on the rare occasion that Mashape is having issues and is timing out. Not much can be done here besides retrying the request.
+
 Other Errors
 ----
 ### `tweepy.error.TweepError: 'Bad Authentication data.'`
