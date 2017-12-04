@@ -1,6 +1,6 @@
-# Using the paid Pro API
+# Using the (paid) Pro API
 
-By default, botometer-python is set up to use our [Free API](https://market.mashape.com/OSoMe/botometer). If you want higher ratelimits, you can sign up for our paid [Pro API](https://market.mashape.com/OSoMe/botometer-pro). To make use of the paid resource requires two small tweaks in the workflow: authentication and endpoint URL.
+By default, botometer-python is set up to use our [Free API](https://market.mashape.com/OSoMe/botometer). If you want higher ratelimits, you can sign up for our paid [Pro API](https://market.mashape.com/OSoMe/botometer-pro). To make use of the paid resource requires two small tweaks in the workflow: [authentication](#authentication) and [endpoint URL](#endpoint-url).
 
 ## Authentication
 
