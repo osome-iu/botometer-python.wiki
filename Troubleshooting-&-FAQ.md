@@ -1,5 +1,10 @@
 Troubleshooting & FAQ
 ====
+Script Errors
+---
+
+### `AttributeError: module 'botometer' has no attribute 'Botometer'`
+Your script is probably named `botometer.py` and it's trying to import itself. Give your script a different name and try again.
 
 HTTP Errors
 ---
