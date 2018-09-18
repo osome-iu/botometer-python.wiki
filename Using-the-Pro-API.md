@@ -28,3 +28,7 @@ To use app-only auth, just omit the `access_token` and `access_token_secret` in 
 ## Endpoint URL
 
 By default, Botometer uses the [Free API endpoint](https://market.mashape.com/OSoMe/botometer#check-account). In order to use the [Pro API endpoint](https://market.mashape.com/OSoMe/botometer-pro#check-account), use the Botometer constructor's `botometer_api_url` keyword argument as in the above example.
+
+## Version
+
+App-only authentication was added in release 1.3. If you're having trouble, try updating your botometer package.
