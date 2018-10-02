@@ -6,6 +6,17 @@ Script Errors
 ### `AttributeError: module 'botometer' has no attribute 'Botometer'`
 Your script is probably named `botometer.py` and it's importing itself instead of the botometer module. Give your script a different name and try again.
 
+Account Errors
+---
+If you are scanning screen names from a list and storing the results, you should also have a way of handling and storing these errors.
+
+### NoTimelineError
+Botometer raises this error when attempting to classify an account with no tweets in its timeline. The backend Botometer service won't return bot scores without any tweets in the timeline -- there's too little data to make a judgement.
+
+### 401 Not Authorized or 404 Not Found
+These errors are raised when an account sets their profile to private, or if the account has been deleted or suspended.
+
+
 HTTP Errors
 ---
 ### 429 Too Many Requests
@@ -33,3 +44,5 @@ Other Errors
 ----
 ### `tweepy.error.TweepError: 'Bad Authentication data.'`
 As discussed in [an issue](https://github.com/IUNetSci/botometer-python/issues/10), this is due to an issue with your Twitter API keys (not Mashape). Check carefully for typos introduced by copy-pasting. You can troubleshoot your Twitter API connection with the Tweepy API object property: `bom.twitter_api`. Try something like [`bom.twitter_api.verify_credentials()`](http://docs.tweepy.org/en/v3.5.0/api.html#API.verify_credentials).
+
+
