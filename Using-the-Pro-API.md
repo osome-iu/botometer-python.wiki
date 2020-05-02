@@ -11,7 +11,7 @@ twitter_app_auth = {
     'consumer_secret': 'xxxxxx',
 }
 # Pro API endpoint
-botometer_api_url = 'https://botometer-pro.p.mashape.com'
+botometer_api_url = 'https://botometer-pro.p.rapidapi.com'
 
 bom = botometer.Botometer(botometer_api_url=botometer_api_url,
                           mashape_key='xxxxxx',
