@@ -1,5 +1,11 @@
 Troubleshooting & FAQ
 ====
+
+Rate limit issues
+---
+If you have trouble querying more than 17,280 accounts per day with the **Ultra** plan, it might be because you are using the default **user authentication**.
+Please refer to https://github.com/IUNetSci/botometer-python#authentication for instruction on how to switch to **app authentication**. 
+
 Script Errors
 ---
 
