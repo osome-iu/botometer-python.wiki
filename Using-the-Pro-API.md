@@ -1,6 +1,6 @@
 # Using the (paid) Pro API
 
-By default, botometer-python is set up to use our [Free API](https://market.mashape.com/OSoMe/botometer). If you want higher ratelimits, you can sign up for our paid [Pro API](https://market.mashape.com/OSoMe/botometer-pro). To make use of the paid resource requires two small tweaks in the workflow: [authentication](#authentication) and [endpoint URL](#endpoint-url).
+By default, botometer-python is set up to use our [Free API](https://rapidapi.com/OSoMe/api/botometer-pro). If you want higher ratelimits, you can sign up for our paid [Pro API](https://rapidapi.com/OSoMe/api/botometer-pro). To make use of the paid resource requires two small tweaks in the workflow: [authentication](#authentication) and [endpoint URL](#endpoint-url).
 
 ## Example
 
@@ -27,7 +27,7 @@ To use app-only auth, just omit the `access_token` and `access_token_secret` in 
 
 ## Endpoint URL
 
-By default, Botometer uses the [Free API endpoint](https://market.mashape.com/OSoMe/botometer#check-account). In order to use the [Pro API endpoint](https://market.mashape.com/OSoMe/botometer-pro#check-account), use the Botometer constructor's `botometer_api_url` keyword argument as in the above example.
+By default, Botometer uses the [https://rapidapi.com/OSoMe/api/botometer-pro#check-account). In order to use the [Pro API endpoint](https://market.mashape.com/OSoMe/botometer-pro#check-account), use the Botometer constructor's `botometer_api_url` keyword argument as in the above example.
 
 ## Version
 
