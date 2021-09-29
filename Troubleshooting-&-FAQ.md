@@ -1,6 +1,19 @@
 Troubleshooting & FAQ
 ====
 
+No module named 'tweepy.error'
+---
+If you encounter the following error
+
+```sh
+ModuleNotFoundError: No module named 'tweepy.error'
+```
+
+it probably means you installed tweepy v4.0.0 or above and it's not back compatible.
+
+To fix the issue, please downgrade tweepy to earlier versions such as v3.10.0.
+
+
 Rate limit issues
 ---
 If you have trouble querying more than 17,280 accounts per day with the **Ultra** plan, it might be because you are using the default **user authentication**.
