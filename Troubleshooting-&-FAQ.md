@@ -9,9 +9,9 @@ If you encounter the following error
 ModuleNotFoundError: No module named 'tweepy.error'
 ```
 
-it probably means you installed tweepy v4.0.0 or above and it's not back compatible.
+it probably means you installed Tweepy v4.0.0 or above and it's not back compatible.
 
-To fix the issue, please downgrade tweepy to earlier versions such as v3.10.0.
+To fix the issue, please downgrade Tweepy to earlier versions such as v3.10.0.
 
 
 Rate limit issues
